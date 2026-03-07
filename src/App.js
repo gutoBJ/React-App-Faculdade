@@ -1,9 +1,12 @@
+import Footer from "./components/footer/footer";
+import Header from "./components/header/header"
 
-
-function App() {
+export default function App() {
   return (
-    <h1>Oi</h1>
+    <>
+      <Header/>
+      <h1>Ola</h1>
+      <Footer/>
+    </>
   );
 }
-
-export default App;
